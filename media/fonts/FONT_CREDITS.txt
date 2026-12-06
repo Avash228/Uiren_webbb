@@ -1,0 +1,12 @@
+Manrope variable font, version @fontsource-variable/manrope 5.2.8.
+Source: https://www.npmjs.com/package/@fontsource-variable/manrope
+Downloaded from https://cdn.jsdelivr.net/npm/@fontsource-variable/manrope@5.2.8/files/
+Copyright: see OFL.txt. License: SIL Open Font License 1.1.
+Subsets: cyrillic-ext, cyrillic, latin. Manrope does not contain the full Kazakh alphabet.
+The unmodified WOFF2 files provide wght 200-800; fonts.css intentionally exposes the requested range 400-800.
+No application dependency added. Keep OFL.txt alongside fonts when redistributing.
+
+Noto Sans variable 5.2.8 from @fontsource-variable/noto-sans via cdn.jsdelivr.net.
+License: SIL Open Font License 1.1 (OFL-Noto-Sans.txt).
+Local cyrillic-ext/cyrillic/latin subsets for full Kazakh typography.
+Manrope official fonts are missing several Kazakh glyphs; Noto Sans must be used for html[lang=kk].

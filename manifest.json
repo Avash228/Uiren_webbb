@@ -1,0 +1,17 @@
+{
+  "short_name": "ÜIREN",
+  "name": "ÜIREN — бесплатное образование и наставничество",
+  "icons": [
+    {
+      "src": "/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#07112C",
+  "background_color": "#07112C",
+  "lang": "ru"
+}
