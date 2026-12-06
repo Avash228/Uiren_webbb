@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/Uiren_webbb/static/css/main.20d990ce.css",
-    "main.js": "/Uiren_webbb/static/js/main.69569cdf.js",
+    "main.js": "/Uiren_webbb/static/js/main.04222165.js",
     "static/js/453.52acedef.chunk.js": "/Uiren_webbb/static/js/453.52acedef.chunk.js",
     "index.html": "/Uiren_webbb/index.html",
     "main.20d990ce.css.map": "/Uiren_webbb/static/css/main.20d990ce.css.map",
-    "main.69569cdf.js.map": "/Uiren_webbb/static/js/main.69569cdf.js.map",
+    "main.04222165.js.map": "/Uiren_webbb/static/js/main.04222165.js.map",
     "453.52acedef.chunk.js.map": "/Uiren_webbb/static/js/453.52acedef.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.20d990ce.css",
-    "static/js/main.69569cdf.js"
+    "static/js/main.04222165.js"
   ]
 }
