@@ -15,7 +15,7 @@ export const Footer = () => {
             WhatsApp:
           </div>
           <div className="footer__data text-xl xl:text-2xl text-darkBlue">
-            +7 777 001 9850
+            <a href="https://wa.me/77471507105">Дамели: +7 747 150 7105</a><br /><a href="https://wa.me/77015266695">Елнара: +7 701 526 6695</a>
           </div>
         </div>
         <div className="footer__column mb-4 lg:mb-0 lg:mr-4">
@@ -31,7 +31,7 @@ export const Footer = () => {
             Instagram:
           </div>
           <div className="footer__data text-xl xl:text-2xl text-darkBlue">
-            @uiren.kz
+            @u1ren.kz
           </div>
         </div>
       </div>

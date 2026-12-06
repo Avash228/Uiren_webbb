@@ -1,0 +1,114 @@
+{
+  "viewports": [
+    {
+      "width": 1440,
+      "imagesDecoded": 9,
+      "noOverflow": true,
+      "localPaths": true,
+      "contrastFailures": 0,
+      "imagesMissingAlt": 0
+    },
+    {
+      "width": 1024,
+      "imagesDecoded": 9,
+      "noOverflow": true,
+      "localPaths": true,
+      "contrastFailures": 0,
+      "imagesMissingAlt": 0
+    },
+    {
+      "width": 768,
+      "imagesDecoded": 9,
+      "noOverflow": true,
+      "localPaths": true,
+      "contrastFailures": 0,
+      "imagesMissingAlt": 0
+    },
+    {
+      "width": 390,
+      "imagesDecoded": 9,
+      "noOverflow": true,
+      "localPaths": true,
+      "contrastFailures": 0,
+      "imagesMissingAlt": 0
+    }
+  ],
+  "languages": [
+    {
+      "route": "en",
+      "localisedAlt": 9
+    },
+    {
+      "route": "kz",
+      "localisedAlt": 9
+    }
+  ],
+  "files": [
+    {
+      "id": "english",
+      "file": "/media/subjects/english-clear.webp",
+      "width": 1400,
+      "height": 933,
+      "bytes": 95390
+    },
+    {
+      "id": "mathematics",
+      "file": "/media/subjects/mathematics.webp",
+      "width": 1200,
+      "height": 675,
+      "bytes": 57150
+    },
+    {
+      "id": "history",
+      "file": "/media/subjects/history.webp",
+      "width": 1142,
+      "height": 875,
+      "bytes": 138998
+    },
+    {
+      "id": "kazakh",
+      "file": "/media/subjects/kazakh.webp",
+      "width": 817,
+      "height": 1200,
+      "bytes": 37010
+    },
+    {
+      "id": "chess",
+      "file": "/media/subjects/chess.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 234064
+    },
+    {
+      "id": "drawing",
+      "file": "/media/subjects/drawing.webp",
+      "width": 900,
+      "height": 1200,
+      "bytes": 60642
+    },
+    {
+      "id": "russian",
+      "file": "/media/subjects/russian-clear.webp",
+      "width": 1400,
+      "height": 1050,
+      "bytes": 195562
+    },
+    {
+      "id": "ict",
+      "file": "/media/subjects/ict-clear.webp",
+      "width": 1120,
+      "height": 1400,
+      "bytes": 104618
+    },
+    {
+      "id": "logic",
+      "file": "/media/subjects/logic-clear.webp",
+      "width": 935,
+      "height": 1400,
+      "bytes": 59042
+    }
+  ],
+  "errors": [],
+  "networkFailures": [],
+  "status": "PASS"
+}

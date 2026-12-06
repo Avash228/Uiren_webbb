@@ -1,25 +1,23 @@
-import { useState } from "react";
 import "./App.css";
-
-import ReactDOM from "react-dom/client";
-import { HashRouter, Routes, Route } from "react-router-dom";
-import { Ru } from "./components/pages/ru/Ru";
-import { Kz } from "./components/pages/kz/Kz";
-import { En } from "./components/pages/en/En";
+import { HashRouter, Route, Routes } from "react-router-dom";
+import { Homepage } from "./Homepage";
+import { Language } from "./siteContent";
 
 function App() {
-  const [language, setLanguage] = useState("ru");
-
+  const path =
+    typeof window !== "undefined"
+      ? window.location.pathname.split("/").filter(Boolean)[0]
+      : "ru";
+  const fallback: Language = path === "en" || path === "kz" ? path : "ru";
   return (
     <HashRouter>
       <Routes>
-        <Route path="/" element={<Ru />} />
-        <Route path="/ru" element={<Ru />} />
-        <Route path="/kz" element={<Kz />}/>
-        <Route path="/en" element={<En />}/>
-      </Routes>      
+        <Route path="/ru" element={<Homepage language="ru" />} />
+        <Route path="/kz" element={<Homepage language="kz" />} />
+        <Route path="/en" element={<Homepage language="en" />} />
+        <Route path="*" element={<Homepage language={fallback} />} />
+      </Routes>
     </HashRouter>
   );
 }
-
 export default App;

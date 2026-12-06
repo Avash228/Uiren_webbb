@@ -1,0 +1,16 @@
+.site-header .tour-trigger { display: inline-flex; align-items: center; justify-content: center; width: 44px; min-width: 44px; min-height: 44px; border: 0; border-radius: 0; background: transparent; color: #e6effa; font-size: 25px; font-weight: 500; }
+.site-header .tour-trigger:hover { color: #b8d8f4; background: transparent; }
+.site-header .tour-trigger:active { color: #fff; }
+.contacts-section .contact-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; }
+.contacts-section .contact-grid a { padding-right: 24px; }
+.contacts-section .contact-grid a > strong { font-size: 19px; }
+.contacts-section .contact-grid a > span { color: #405d77; font-size: 13px; }
+@media (max-width: 1120px) {
+  .contacts-section .contact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 40px; }
+  .contacts-section .contact-grid a > strong { font-size: 21px; }
+}
+@media (max-width: 640px) {
+  .site-header .tour-trigger { width: 38px; min-width: 38px; font-size: 24px; }
+  .contacts-section .contact-grid { grid-template-columns: 1fr; gap: 16px; }
+  .contacts-section .contact-grid a > strong { font-size: 21px; }
+}

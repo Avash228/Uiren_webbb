@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "filesScanned": 6,
+  "unreadable": [],
+  "skipped": [],
+  "findings": [
+    {
+      "rule": "glow-shadow",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "work\\catalog-update\\src\\SubjectExplorer.css",
+      "line": 19,
+      "snippet": ".subject-feature { position: absolute; inset: 0 0 auto auto; width: 51%; min-height: 630px; overflow: hidden; background",
+      "message": "Colored glow shadow.",
+      "fix": "Shadows carry depth, not color: use the platform elevation or a soft neutral shadow, or remove it."
+    }
+  ]
+}

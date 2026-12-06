@@ -1,0 +1,58 @@
+{
+  "viewport": [
+    1440,
+    1000
+  ],
+  "controls": 39,
+  "noName": [],
+  "small": [],
+  "positiveTabindex": 0,
+  "imgNoAlt": 0,
+  "h1": 1,
+  "dupNames": [
+    "A:Стать волонтёром↗ x2"
+  ],
+  "clickableNonControls": [],
+  "clipped": [],
+  "pageOverflow": 0,
+  "overflowOffenders": [],
+  "meaningAlone": [],
+  "tooltips": {
+    "total": 0,
+    "onControl": 0,
+    "insideControl": 0
+  },
+  "sizes": {
+    "9": 5,
+    "10": 1,
+    "11": 33,
+    "12": 13,
+    "13": 11,
+    "14": 26,
+    "15": 16,
+    "16": 9,
+    "17": 5,
+    "18": 8,
+    "19": 6,
+    "20": 3,
+    "21": 11,
+    "22": 7,
+    "23": 4,
+    "24": 2,
+    "26": 2,
+    "27": 15,
+    "32": 3,
+    "43": 3,
+    "46": 7,
+    "48": 1,
+    "50": 1,
+    "66": 3,
+    "70": 3
+  },
+  "smallText": 39,
+  "contrastFailTotal": 0,
+  "contrastFails": [],
+  "contrastUnchecked": 0,
+  "copy": [],
+  "questionsInCopy": []
+}
