@@ -15,7 +15,7 @@ import {
 const navIds = ["about", "subjects", "process", "faq", "footer"];
 export function Wordmark() {
   return <span className="wordmark" aria-label="ÜIREN">
-    <img src="/media/project/paper-logo.webp" alt="ÜIREN — оригинальный логотип на клетчатой бумаге" width="82" height="73" />
+    <img src="/Uiren_webbb/media/project/paper-logo.webp" alt="ÜIREN — оригинальный логотип на клетчатой бумаге" width="82" height="73" />
     <span aria-hidden="true">ÜIREN</span>
   </span>;
 }
@@ -38,7 +38,7 @@ export function Homepage({ language }: { language: Language }) {
     document
       .querySelector('meta[property="og:description"]')
       ?.setAttribute("content", text.description);
-    const canonical = `https://uirenweb.github.io${language === "ru" && window.location.pathname === "/" ? "/" : `/${language}/`}`;
+    const canonical = `https://avash228.github.io/Uiren_webbb${language === "ru" && window.location.pathname === "/Uiren_webbb/" ? "/" : `/${language}/`}`;
     document
       .querySelector('link[rel="canonical"]')
       ?.setAttribute("href", canonical);
@@ -136,7 +136,7 @@ export function Homepage({ language }: { language: Language }) {
                   aria-label="Language / Язык / Тіл"
                   value={language}
                   onChange={(event) => {
-                    window.location.href = `/${event.target.value}/`;
+                    window.location.href = `/Uiren_webbb/${event.target.value}/`;
                   }}
                 >
                   <option value="kz">KZ</option>
@@ -449,18 +449,18 @@ export function Homepage({ language }: { language: Language }) {
           <div className="footer-meta">
             <span>© {new Date().getFullYear()} Үйрен</span>
             <span>{text.nonprofit}</span>
-            <a className="credits-link" href="/image-credits.html">{language === "ru" ? "Источники изображений" : language === "kz" ? "Сурет дереккөздері" : "Image credits"}</a>
+            <a className="credits-link" href="/Uiren_webbb/image-credits.html">{language === "ru" ? "Источники изображений" : language === "kz" ? "Сурет дереккөздері" : "Image credits"}</a>
             <nav
               className="footer-languages"
               aria-label="Language / Язык / Тіл"
             >
-              <a href="/kz/" lang="kk" hrefLang="kk">
+              <a href="/Uiren_webbb/kz/" lang="kk" hrefLang="kk">
                 Қазақша
               </a>
-              <a href="/ru/" lang="ru" hrefLang="ru">
+              <a href="/Uiren_webbb/ru/" lang="ru" hrefLang="ru">
                 Русский
               </a>
-              <a href="/en/" lang="en" hrefLang="en">
+              <a href="/Uiren_webbb/en/" lang="en" hrefLang="en">
                 English
               </a>
             </nav>

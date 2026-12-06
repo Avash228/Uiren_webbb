@@ -6,7 +6,7 @@ import { Language } from "./siteContent";
 function App() {
   const path =
     typeof window !== "undefined"
-      ? window.location.pathname.split("/").filter(Boolean)[0]
+      ? window.location.pathname.split("/").filter(Boolean).pop()
       : "ru";
   const fallback: Language = path === "en" || path === "kz" ? path : "ru";
   return (

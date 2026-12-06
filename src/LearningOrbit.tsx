@@ -235,7 +235,7 @@ export function LearningOrbit({ language }: { language: Language }) {
         <g className="scene-core" transform="translate(320 300) rotate(-12)" filter="url(#scene-core-shadow)" aria-hidden="true">
           <rect x="-89" y="-89" width="178" height="178" rx="43" fill="url(#scene-core)" stroke="#537cce" strokeOpacity=".7" />
           <rect x="-79" y="-79" width="158" height="158" rx="35" fill="none" stroke="#84adff" strokeOpacity=".22" />
-          <g transform="rotate(12)"><image href="/media/project/u-symbol.png" x="-36" y="-53" width="72" height="106" /></g>
+          <g transform="rotate(12)"><image href="/Uiren_webbb/media/project/u-symbol.png" x="-36" y="-53" width="72" height="106" /></g>
         </g>
         <g className="scene-subject scene-math" transform="translate(110 155) rotate(-8)" filter="url(#scene-shadow)" aria-hidden="true">
           <rect x="-90" y="-82" width="180" height="164" rx="15" fill="url(#scene-math)" stroke="#4c6fa5" strokeOpacity=".6" />

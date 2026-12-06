@@ -27,7 +27,7 @@ export function LeadershipSection({ language }: { language: Language }) {
         <div className="lead-organization">
           <div className="lead-root">
             <img
-              src="/media/project/paper-logo.webp"
+              src="/Uiren_webbb/media/project/paper-logo.webp"
               alt=""
               width="90"
               height="80"

@@ -27,7 +27,7 @@ const escape = value => value.replace(/&/g, '&amp;').replace(/"/g, '&quot;').rep
 const source = fs.readFileSync(path.join(root, 'build/index.html'), 'utf8');
 function page(language, pathname) {
   const content = pages[language];
-  const url = `https://uirenweb.github.io${pathname}`;
+  const url = `https://avash228.github.io/Uiren_webbb${pathname}`;
   let html = source
     .replace(/<html lang="[^"]*"/, `<html lang="${content.lang}"`)
     .replace(/<title>[^<]*<\/title>/, `<title>${escape(content.title)}</title>`)

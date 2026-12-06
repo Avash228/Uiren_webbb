@@ -15,9 +15,9 @@ export function LessonSection({ language }: { language: Language }) {
         <p>{t.body}</p>
       </div>
       <div className="lesson-editorial">
-        <figure className="lesson-main"><img src="/media/project/lesson-english.webp" alt={t.englishAlt} width="597" height="377" loading="lazy" decoding="async" /><figcaption>{t.english}</figcaption></figure>
-        <figure className="lesson-game"><img src="/media/project/lesson-game.webp" alt={t.gameAlt} width="597" height="322" loading="lazy" decoding="async" /><figcaption>{t.game}</figcaption></figure>
-        <figure className="lesson-maths"><img src="/media/project/lesson-maths.webp" alt={t.mathsAlt} width="1160" height="640" loading="lazy" decoding="async" /><figcaption>{t.maths}</figcaption></figure>
+        <figure className="lesson-main"><img src="/Uiren_webbb/media/project/lesson-english.webp" alt={t.englishAlt} width="597" height="377" loading="lazy" decoding="async" /><figcaption>{t.english}</figcaption></figure>
+        <figure className="lesson-game"><img src="/Uiren_webbb/media/project/lesson-game.webp" alt={t.gameAlt} width="597" height="322" loading="lazy" decoding="async" /><figcaption>{t.game}</figcaption></figure>
+        <figure className="lesson-maths"><img src="/Uiren_webbb/media/project/lesson-maths.webp" alt={t.mathsAlt} width="1160" height="640" loading="lazy" decoding="async" /><figcaption>{t.maths}</figcaption></figure>
       </div>
       <p className="privacy-note">{t.privacy}</p>
     </div>

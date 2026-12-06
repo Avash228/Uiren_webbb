@@ -14,7 +14,7 @@ export const subjectImages = [
     },
     "width": 1400,
     "height": 933,
-    "file": "/media/subjects/english-clear.webp",
+    "file": "/Uiren_webbb/media/subjects/english-clear.webp",
     "verified": "2026-12-06",
     "changes": "Resized proportionally to maximum 1400 px, converted to WebP and stripped of metadata. Display may crop with object-fit. No generative editing."
   },
@@ -31,7 +31,7 @@ export const subjectImages = [
     "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Mathnote894462.jpg/1280px-Mathnote894462.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "file": "/media/subjects/mathematics.webp",
+    "file": "/Uiren_webbb/media/subjects/mathematics.webp",
     "verified": "2026-12-06",
     "changes": "Resized to maximum 1200 px, converted to WebP, metadata removed. Display may crop with object-fit. No generative editing.",
     "width": 1200,
@@ -50,7 +50,7 @@ export const subjectImages = [
     "download": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Ahmet_yasawi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "file": "/media/subjects/history.webp",
+    "file": "/Uiren_webbb/media/subjects/history.webp",
     "verified": "2026-12-06",
     "changes": "Resized to maximum 1200 px, converted to WebP, metadata removed. Display may crop with object-fit. No generative editing.",
     "width": 1142,
@@ -69,7 +69,7 @@ export const subjectImages = [
     "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Verses_of_the_Kazakh_Poet_Abai_Ibrahim_Kunanbayev_WDL7321.pdf/page1-1280px-Verses_of_the_Kazakh_Poet_Abai_Ibrahim_Kunanbayev_WDL7321.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "license": "Public domain",
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "file": "/media/subjects/kazakh.webp",
+    "file": "/Uiren_webbb/media/subjects/kazakh.webp",
     "verified": "2026-12-06",
     "changes": "Resized to maximum 1200 px, converted to WebP, metadata removed. Display may crop with object-fit. No generative editing.",
     "width": 817,
@@ -88,7 +88,7 @@ export const subjectImages = [
       "en": "Wooden chess pieces on a chessboard",
       "kz": "Шахмат тақтасындағы ағаш фигуралар"
     },
-    "file": "/media/subjects/chess.webp",
+    "file": "/Uiren_webbb/media/subjects/chess.webp",
     "verified": "2026-12-06",
     "changes": "Resized to maximum 1200 px, converted to WebP, metadata removed. Display may crop with object-fit. No generative editing.",
     "width": 1200,
@@ -106,7 +106,7 @@ export const subjectImages = [
       "en": "A close-up of paintbrushes",
       "kz": "Сурет салуға арналған қылқаламдар"
     },
-    "file": "/media/subjects/drawing.webp",
+    "file": "/Uiren_webbb/media/subjects/drawing.webp",
     "verified": "2026-12-06",
     "changes": "Resized to maximum 1200 px, converted to WebP, metadata removed. Display may crop with object-fit. No generative editing.",
     "width": 900,
@@ -127,7 +127,7 @@ export const subjectImages = [
     },
     "width": 1400,
     "height": 1050,
-    "file": "/media/subjects/russian-clear.webp",
+    "file": "/Uiren_webbb/media/subjects/russian-clear.webp",
     "verified": "2026-12-06",
     "changes": "Resized proportionally to maximum 1400 px, converted to WebP and stripped of metadata. Display may crop with object-fit. No generative editing."
   },
@@ -146,7 +146,7 @@ export const subjectImages = [
     },
     "width": 1120,
     "height": 1400,
-    "file": "/media/subjects/ict-clear.webp",
+    "file": "/Uiren_webbb/media/subjects/ict-clear.webp",
     "verified": "2026-12-06",
     "changes": "EXIF orientation applied; center-cropped to 4:5, resized to 1120 by 1400 pixels and encoded as WebP. No generated content or retouching. Adapted image remains CC BY-SA 4.0."
   },
@@ -165,7 +165,7 @@ export const subjectImages = [
     },
     "width": 935,
     "height": 1400,
-    "file": "/media/subjects/logic-clear.webp",
+    "file": "/Uiren_webbb/media/subjects/logic-clear.webp",
     "verified": "2026-12-06",
     "changes": "EXIF orientation applied, resized proportionally to a maximum dimension of 1400 px and encoded as WebP. No generated content or retouching."
   }
