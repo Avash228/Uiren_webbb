@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "filesScanned": 3,
+  "unreadable": [],
+  "skipped": [],
+  "findings": [
+    {
+      "rule": "focus-removed",
+      "family": "accessibility",
+      "severity": "noticeable",
+      "file": "src\\App.css",
+      "line": 116,
+      "snippet": "outline: 0;",
+      "message": "Focus outline removed with nothing in its place.",
+      "fix": "Keep a visible :focus-visible style in the palette: a 2px outline or ring with an offset."
+    },
+    {
+      "rule": "focus-removed",
+      "family": "accessibility",
+      "severity": "noticeable",
+      "file": "src\\App.css",
+      "line": 1469,
+      "snippet": "outline: none;",
+      "message": "Focus outline removed with nothing in its place.",
+      "fix": "Keep a visible :focus-visible style in the palette: a 2px outline or ring with an offset."
+    },
+    {
+      "rule": "tracked-caps-label",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "src\\App.css",
+      "line": 320,
+      "snippet": "text-transform: uppercase;",
+      "message": "Small label in tracked capitals, the eyebrow above every section.",
+      "fix": "Use sentence case in the body face, one step smaller, without letter spacing. Or delete the label and let the heading carry the section."
+    },
+    {
+      "rule": "status-dot",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "src\\App.css",
+      "line": 324,
+      "snippet": "width: 6px;",
+      "message": "Small colored dot. Decorative dots next to labels are a common generated tell.",
+      "fix": "Keep it only if it shows a real status the user acts on, with a text label or shape, never color alone. Otherwise delete it."
+    },
+    {
+      "rule": "glow-shadow",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "src\\App.css",
+      "line": 329,
+      "snippet": "box-shadow: 0 0 12px #437dff;",
+      "message": "Colored glow shadow.",
+      "fix": "Shadows carry depth, not color: use the platform elevation or a soft neutral shadow, or remove it."
+    },
+    {
+      "rule": "hover-scale",
+      "family": "motion",
+      "severity": "minor",
+      "file": "src\\App.css",
+      "line": 381,
+      "snippet": ".btn:hover {",
+      "message": "Cards that grow on hover.",
+      "fix": "Show hover with a quick color or surface change. Keep scale for a small press-down on buttons."
+    },
+    {
+      "rule": "glow-shadow",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "src\\App.css",
+      "line": 387,
+      "snippet": "box-shadow: 0 7px 24px rgba(19, 85, 245, 0.18);",
+      "message": "Colored glow shadow.",
+      "fix": "Shadows carry depth, not color: use the platform elevation or a soft neutral shadow, or remove it."
+    },
+    {
+      "rule": "glow-shadow",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "src\\App.css",
+      "line": 391,
+      "snippet": "box-shadow: 0 10px 32px #1355f54a;",
+      "message": "Colored glow shadow.",
+      "fix": "Shadows carry depth, not color: use the platform elevation or a soft neutral shadow, or remove it."
+    },
+    {
+      "rule": "status-dot",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "src\\App.css",
+      "line": 440,
+      "snippet": "width: 5px;",
+      "message": "Small colored dot. Decorative dots next to labels are a common generated tell.",
+      "fix": "Keep it only if it shows a real status the user acts on, with a text label or shape, never color alone. Otherwise delete it."
+    },
+    {
+      "rule": "glow-shadow",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "src\\App.css",
+      "line": 444,
+      "snippet": "box-shadow: 0 0 8px #1355f5;",
+      "message": "Colored glow shadow.",
+      "fix": "Shadows carry depth, not color: use the platform elevation or a soft neutral shadow, or remove it."
+    },
+    {
+      "rule": "glow-shadow",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "src\\App.css",
+      "line": 482,
+      "snippet": "box-shadow:",
+      "message": "Colored glow shadow.",
+      "fix": "Shadows carry depth, not color: use the platform elevation or a soft neutral shadow, or remove it."
+    },
+    {
+      "rule": "status-dot",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "src\\App.css",
+      "line": 507,
+      "snippet": "width: 9px;",
+      "message": "Small colored dot. Decorative dots next to labels are a common generated tell.",
+      "fix": "Keep it only if it shows a real status the user acts on, with a text label or shape, never color alone. Otherwise delete it."
+    },
+    {
+      "rule": "glow-shadow",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "src\\App.css",
+      "line": 511,
+      "snippet": "box-shadow: 0 0 17px #1355f5;",
+      "message": "Colored glow shadow.",
+      "fix": "Shadows carry depth, not color: use the platform elevation or a soft neutral shadow, or remove it."
+    },
+    {
+      "rule": "hover-scale",
+      "family": "motion",
+      "severity": "minor",
+      "file": "src\\App.css",
+      "line": 541,
+      "snippet": ".space-card:hover {",
+      "message": "Cards that grow on hover.",
+      "fix": "Show hover with a quick color or surface change. Keep scale for a small press-down on buttons."
+    },
+    {
+      "rule": "hover-scale",
+      "family": "motion",
+      "severity": "minor",
+      "file": "src\\App.css",
+      "line": 940,
+      "snippet": ".subject-card:hover {",
+      "message": "Cards that grow on hover.",
+      "fix": "Show hover with a quick color or surface change. Keep scale for a small press-down on buttons."
+    },
+    {
+      "rule": "hover-scale",
+      "family": "motion",
+      "severity": "minor",
+      "file": "src\\App.css",
+      "line": 945,
+      "snippet": ".subject-card:hover:after {",
+      "message": "Cards that grow on hover.",
+      "fix": "Show hover with a quick color or surface change. Keep scale for a small press-down on buttons."
+    },
+    {
+      "rule": "glow-shadow",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "src\\App.css",
+      "line": 1079,
+      "snippet": "box-shadow: 0 5px 25px #06235a44;",
+      "message": "Colored glow shadow.",
+      "fix": "Shadows carry depth, not color: use the platform elevation or a soft neutral shadow, or remove it."
+    },
+    {
+      "rule": "glow-shadow",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "src\\App.css",
+      "line": 1114,
+      "snippet": "text-shadow: 0 15px 35px #00236f33;",
+      "message": "Colored glow shadow.",
+      "fix": "Shadows carry depth, not color: use the platform elevation or a soft neutral shadow, or remove it."
+    },
+    {
+      "rule": "decorative-pulse",
+      "family": "motion",
+      "severity": "minor",
+      "file": "src\\App.css",
+      "line": 1435,
+      "snippet": ".intro-dots {",
+      "message": "Pulsing or pinging element that is not a loading skeleton.",
+      "fix": "Animate only what is live or loading. Remove looping motion from badges, dots, and buttons."
+    },
+    {
+      "rule": "glow-shadow",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "src\\App.css",
+      "line": 1448,
+      "snippet": "box-shadow:",
+      "message": "Colored glow shadow.",
+      "fix": "Shadows carry depth, not color: use the platform elevation or a soft neutral shadow, or remove it."
+    }
+  ]
+}

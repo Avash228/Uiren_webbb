@@ -21,3 +21,13 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Matching: never commit private exports or deployment configuration
+/automation/matching/private/
+/automation/matching/backups/
+/automation/matching/exports/
+/automation/matching/*.local.gs
+/automation/matching/.clasp.json
+
+# Original lesson media may contain personal information; do not publish.
+/source-media/

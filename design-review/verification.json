@@ -1,0 +1,129 @@
+{
+  "viewports": [
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "allImagesLoaded": true,
+      "header": "rgb(9, 24, 46)",
+      "hero": "rgb(16, 31, 61)",
+      "staticVisible": 7,
+      "allWords": 7
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "allImagesLoaded": true,
+      "header": "rgb(9, 24, 46)",
+      "hero": "rgb(16, 31, 61)",
+      "staticVisible": 7,
+      "allWords": 7
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "allImagesLoaded": true,
+      "header": "rgb(9, 24, 46)",
+      "hero": "rgb(16, 31, 61)",
+      "staticVisible": 7,
+      "allWords": 7
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "allImagesLoaded": true,
+      "header": "rgb(9, 24, 46)",
+      "hero": "rgb(16, 31, 61)",
+      "staticVisible": 7,
+      "allWords": 7
+    }
+  ],
+  "checks": [
+    "1440, 1024, 768 and 390px: no horizontal overflow, all local images loaded, distinct header/hero, primary action visible.",
+    "Three languages, language switch, legacy hash route, subject filters, original form URLs, FAQ keyboard, mobile menu/Escape, guided tour next/back/Escape/focus restore.",
+    "320px minimum width and 200% equivalent reflow checked.",
+    "Orbit continuous movement, pause/resume and live prefers-reduced-motion change verified.",
+    "Five crossing orbital lines, seven exact user-provided labels and the original local Ü image are present.",
+    "Deterministic 200 seconds at all four widths: 100 sampled phases each; visible glyphs do not collide with one another or the core/subject/mentor panels; at least three labels remain visible.",
+    "Dark system preference checked; no runtime or asset errors."
+  ],
+  "consoleErrors": [],
+  "networkFailures": [],
+  "orbit": [
+    {
+      "width": 1440,
+      "samples": 100,
+      "simulatedSeconds": 200,
+      "initialVisible": 6,
+      "minVisible": 3,
+      "averageVisible": 5.07,
+      "maxVisible": 7,
+      "seen": [
+        "жаным",
+        "Печорин",
+        "Art majors",
+        "1 + 1 = 2",
+        "team furia",
+        "class Gao",
+        "128√e980"
+      ],
+      "collisions": []
+    },
+    {
+      "width": 1024,
+      "samples": 100,
+      "simulatedSeconds": 200,
+      "initialVisible": 7,
+      "minVisible": 3,
+      "averageVisible": 4.82,
+      "maxVisible": 7,
+      "seen": [
+        "жаным",
+        "Печорин",
+        "Art majors",
+        "1 + 1 = 2",
+        "team furia",
+        "class Gao",
+        "128√e980"
+      ],
+      "collisions": []
+    },
+    {
+      "width": 768,
+      "samples": 100,
+      "simulatedSeconds": 200,
+      "initialVisible": 7,
+      "minVisible": 3,
+      "averageVisible": 4.53,
+      "maxVisible": 6,
+      "seen": [
+        "жаным",
+        "Печорин",
+        "Art majors",
+        "1 + 1 = 2",
+        "team furia",
+        "128√e980",
+        "class Gao"
+      ],
+      "collisions": []
+    },
+    {
+      "width": 390,
+      "samples": 100,
+      "simulatedSeconds": 200,
+      "initialVisible": 7,
+      "minVisible": 3,
+      "averageVisible": 4.53,
+      "maxVisible": 6,
+      "seen": [
+        "жаным",
+        "Печорин",
+        "Art majors",
+        "1 + 1 = 2",
+        "team furia",
+        "128√e980",
+        "class Gao"
+      ],
+      "collisions": []
+    }
+  ]
+}

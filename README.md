@@ -1,46 +1,57 @@
-# Getting Started with Create React App
+# ÜIREN: сайт и отдельная автоматизация подбора
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Существующий проект React 18 + TypeScript + Create React App. Новый интерфейс находится в `src/Homepage.tsx`, общие переводы — `src/siteContent.ts`, вступление и экскурсия — `src/SiteExperience.tsx`. Старые компоненты и материалы сохранены для истории и сверки.
 
-## Available Scripts
+## Локальный запуск
 
-In the project directory, you can run:
+Нужны Node.js и npm. В PowerShell:
 
-### `npm start`
+```powershell
+cd C:\Users\Avashka\OneDrive\Desktop\Uiren
+npm ci
+npm start
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+Откройте адрес из терминала (обычно `http://localhost:3000`). Вступление показывается один раз за сессию вкладки. Для повторной проверки используйте новую сессию или очистите sessionStorage в инструментах разработчика. Экскурсию можно перезапустить из меню сайта.
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## Проверки и сборка
 
-### `npm test`
+```powershell
+npm run typecheck
+npm test -- --watchAll=false --runInBand
+npm run build
+npm run test:static
+npm run test:matching
+npm run preview
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+`npm run build` автоматически запускает `postbuild`: `scripts/prerender.cjs`. Он создаёт HTML с реальным содержимым для `/`, `/ru/`, `/kz/`, `/en/`, а также `404.html` и `.nojekyll`. React обслуживает интерактивность после загрузки. Preview работает на `http://127.0.0.1:4173` и показывает папку `build`. Команда preview завершает работу по Ctrl+C.
 
-### `npm run build`
+`HashRouter` оставлен для совместимости с `/#/ru`, `/#/kz`, `/#/en`. Основные языковые ссылки ведут на статические пути. Не переносите проект на BrowserRouter без статических файлов: GitHub Pages не предоставляет произвольный SPA rewrite. Метаданные, canonical, hreflang и sitemap указывают на обычные URL без hash. Для корня canonical — `/`, для переводов — соответствующая языковая страница.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+SEO включает title, description, Open Graph, Twitter Card, локальную PNG-карточку, Organization JSON-LD, robots.txt и sitemap.xml. Сборка предварительно выводит реальное содержимое React, а не отдельный дублирующий текст для роботов. Это не гарантирует индексацию или позиции в поиске. Подход опирается на [рекомендации Google по JavaScript SEO](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics).
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Ссылки и материалы
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Анкеты централизованы в `src/siteContent.ts`. Сохранены адреса из локального проекта. В браузере обе анкеты открылись и запросили Google-вход; приём заявок и возможность отправки не проверялись. В опубликованной версии сайта обнаружены другие ID анкет. Перед публикацией координатору нужно подтвердить актуальные адреса, не подменяя их догадками.
 
-### `npm run eject`
+Предметы, контакты и отзывы взяты из существующего проекта. Переводы отзывов также были в старых языковых компонентах. Новые имена, достижения и отзывы не добавлялись. Старые изображения остались в репозитории, но устаревшая 3D-иллюстрация не используется в новой главной.
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## Отдельная matching-система
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Исходники находятся в `automation/matching/`; начните с её `README.md` и `USER_GUIDE_RU.md`. Сайт не импортирует эти файлы, не читает Google Sheets и не содержит персональных данных. Локальные `.gs`-файлы сами по себе не запускаются: их необходимо вручную перенести в привязанный к закрытой таблице Apps Script проект и настроить источники.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+Не помещайте настоящие выгрузки регистраций в публичный репозиторий. Для локальных приватных файлов предусмотрены исключённые из Git `automation/matching/private/`, `backups/`, `exports/` и `*.local.gs`. Исключение Git не заменяет ограниченный доступ к самим файлам и Google Drive.
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+## Безопасная подготовка публикации
 
-## Learn More
+Изменения готовятся в `feat/uiren-redesign-matching`. Ничего не отправляется в GitHub и не публикуется автоматически. Перед публикацией:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+1. Подтвердите анкеты, контакты, переводы и разрешение на дальнейшее использование исходных отзывов.
+2. Выполните проверки выше. Просмотрите `git diff --check`, `git status --short` и `git diff`.
+3. Проверьте, что нет персональных данных, секретов и приватной конфигурации. Стадируйте только осознанно выбранные исходники.
+4. После вашего отдельного разрешения сделайте commit, push в ветку и pull request в `main`. Не выполняйте force-push.
+5. После review отдельно разрешите публикацию. В текущем package.json уже был `deploy` через gh-pages; он публикует папку `build`, но сначала нужно проверить Pages Source в настройках репозитория. Если используется GitHub Actions, публикуйте артефакт `build` после полного `npm run build` с postbuild.
+6. После публикации проверьте прямые `/ru/`, `/kz/`, `/en/`, старые hash-ссылки, 404, sitemap, анкеты и отображение OG-карточки. При необходимости отправьте sitemap в управляемую вами Search Console.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Настройка Google Apps Script и выдача доступа к реальным данным — отдельный этап после согласования структуры форм. Закрытие регистраций запланировано на 19 ноября 2026 года; эта дата не включает автоматическое подключение источников или публикацию.

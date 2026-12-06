@@ -1,0 +1,94 @@
+{
+  "viewports": [
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "contrastFailTotal": 0,
+      "noName": [],
+      "small": [],
+      "clipped": [],
+      "imgNoAlt": 0,
+      "tour": {
+        "text": "?",
+        "border": "0px",
+        "radius": "0px",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "contrastFailTotal": 0,
+      "noName": [],
+      "small": [],
+      "clipped": [],
+      "imgNoAlt": 0,
+      "tour": {
+        "text": "?",
+        "border": "0px",
+        "radius": "0px",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "contrastFailTotal": 0,
+      "noName": [],
+      "small": [],
+      "clipped": [],
+      "imgNoAlt": 0,
+      "tour": {
+        "text": "?",
+        "border": "0px",
+        "radius": "0px",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "contrastFailTotal": 0,
+      "noName": [],
+      "small": [],
+      "clipped": [],
+      "imgNoAlt": 0,
+      "tour": {
+        "text": "?",
+        "border": "0px",
+        "radius": "0px",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    }
+  ],
+  "languages": [
+    {
+      "route": "en",
+      "lang": "en",
+      "subjects": 9,
+      "leaders": 8,
+      "contacts": "PASS"
+    },
+    {
+      "route": "kz",
+      "lang": "kk",
+      "subjects": 9,
+      "leaders": 8,
+      "contacts": "PASS"
+    },
+    {
+      "route": "ru",
+      "lang": "ru",
+      "subjects": 9,
+      "leaders": 8,
+      "contacts": "PASS"
+    }
+  ],
+  "checks": [
+    "1440, 1024, 768, 390px: all nine subject choices update the single preview and local photograph; no mobile preview overlap; no overflow, missing alt, missing names, clipped text, small targets or contrast errors.",
+    "RU/KZ/EN: eight leadership branches and localised descriptions, exact two WhatsApp contacts and Instagram, matching structured metadata, existing registration links, filters 3/3/9, keyboard preview selection, visible focus, tour/Escape/focus restore, FAQ, mobile menu and language/hash routes.",
+    "320px and equivalent 200% reflow checked; the hero/orbit source was not changed in this task."
+  ],
+  "consoleErrors": [],
+  "networkFailures": []
+}
