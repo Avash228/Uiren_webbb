@@ -1,0 +1,15 @@
+[35msrc/Homepage.tsx[m[36m:[m[32m18[m[36m:[m    <img src="[1;31m/media/[mproject/paper-logo.webp" alt="ÜIREN — оригинальный логотип на клетчатой бумаге" width="82" height="73" />
+[35msrc/LeadershipSection.tsx[m[36m:[m[32m30[m[36m:[m              src="[1;31m/media/[mproject/paper-logo.webp"
+[35msrc/LearningOrbit.tsx[m[36m:[m[32m238[m[36m:[m          <g transform="rotate(12)"><image href="[1;31m/media/[mproject/u-symbol.png" x="-36" y="-53" width="72" height="106" /></g>
+[35msrc/LessonSection.tsx[m[36m:[m[32m18[m[36m:[m        <figure className="lesson-main"><img src="[1;31m/media/[mproject/lesson-english.webp" alt={t.englishAlt} width="597" height="377" loading="lazy" decoding="async" /><figcaption>{t.english}</figcaption></figure>
+[35msrc/LessonSection.tsx[m[36m:[m[32m19[m[36m:[m        <figure className="lesson-game"><img src="[1;31m/media/[mproject/lesson-game.webp" alt={t.gameAlt} width="597" height="322" loading="lazy" decoding="async" /><figcaption>{t.game}</figcaption></figure>
+[35msrc/LessonSection.tsx[m[36m:[m[32m20[m[36m:[m        <figure className="lesson-maths"><img src="[1;31m/media/[mproject/lesson-maths.webp" alt={t.mathsAlt} width="1160" height="640" loading="lazy" decoding="async" /><figcaption>{t.maths}</figcaption></figure>
+[35msrc/subjectImages.ts[m[36m:[m[32m17[m[36m:[m    "file": "[1;31m/media/[msubjects/english-clear.webp",
+[35msrc/subjectImages.ts[m[36m:[m[32m34[m[36m:[m    "file": "[1;31m/media/[msubjects/mathematics.webp",
+[35msrc/subjectImages.ts[m[36m:[m[32m53[m[36m:[m    "file": "[1;31m/media/[msubjects/history.webp",
+[35msrc/subjectImages.ts[m[36m:[m[32m72[m[36m:[m    "file": "[1;31m/media/[msubjects/kazakh.webp",
+[35msrc/subjectImages.ts[m[36m:[m[32m91[m[36m:[m    "file": "[1;31m/media/[msubjects/chess.webp",
+[35msrc/subjectImages.ts[m[36m:[m[32m109[m[36m:[m    "file": "[1;31m/media/[msubjects/drawing.webp",
+[35msrc/subjectImages.ts[m[36m:[m[32m130[m[36m:[m    "file": "[1;31m/media/[msubjects/russian-clear.webp",
+[35msrc/subjectImages.ts[m[36m:[m[32m149[m[36m:[m    "file": "[1;31m/media/[msubjects/ict-clear.webp",
+[35msrc/subjectImages.ts[m[36m:[m[32m168[m[36m:[m    "file": "[1;31m/media/[msubjects/logic-clear.webp",

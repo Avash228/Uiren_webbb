@@ -38,25 +38,6 @@
     "height": 675
   },
   {
-    "id": "history",
-    "title": "File:Ahmet yasawi.jpg",
-    "author": "CentrAsia",
-    "alt": {
-      "ru": "Мавзолей Ходжи Ахмеда Ясави в Туркестане",
-      "en": "The Mausoleum of Khoja Ahmed Yasawi in Turkistan",
-      "kz": "Түркістандағы Қожа Ахмет Ясауи кесенесі"
-    },
-    "source": "https://commons.wikimedia.org/wiki/File:Ahmet_yasawi.jpg",
-    "download": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Ahmet_yasawi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "file": "/media/subjects/history.webp",
-    "verified": "2026-12-06",
-    "changes": "Resized to maximum 1200 px, converted to WebP, metadata removed. Display may crop with object-fit. No generative editing.",
-    "width": 1142,
-    "height": 875
-  },
-  {
     "id": "kazakh",
     "title": "File:Verses of the Kazakh Poet Abai Ibrahim Kunanbayev WDL7321.pdf",
     "author": "Абай Құнанбайұлы (1845–1904); Национальная библиотека Казахстана / World Digital Library",
@@ -75,42 +56,6 @@
     "width": 817,
     "height": 1200,
     "additionalSource": "https://www.loc.gov/item/2021666152/"
-  },
-  {
-    "id": "chess",
-    "author": "Jani Kaasinen",
-    "source": "https://unsplash.com/photos/brown-chess-pieces-on-brown-wooden-chess-board-7VGzV09YnvA",
-    "download": "https://images.unsplash.com/photo-1602968407815-5963b28c66af?fm=jpg&w=1400&q=90",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "alt": {
-      "ru": "Деревянные шахматные фигуры на настоящей доске",
-      "en": "Wooden chess pieces on a chessboard",
-      "kz": "Шахмат тақтасындағы ағаш фигуралар"
-    },
-    "file": "/media/subjects/chess.webp",
-    "verified": "2026-12-06",
-    "changes": "Resized to maximum 1200 px, converted to WebP, metadata removed. Display may crop with object-fit. No generative editing.",
-    "width": 1200,
-    "height": 800
-  },
-  {
-    "id": "drawing",
-    "author": "Anna Ozola",
-    "source": "https://unsplash.com/photos/a-close-up-of-a-bunch-of-paint-brushes-dzzx7hVpid0",
-    "download": "https://images.unsplash.com/photo-1740251536721-544b0fde73b2?fm=jpg&w=1400&q=90",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "alt": {
-      "ru": "Кисти для рисования крупным планом",
-      "en": "A close-up of paintbrushes",
-      "kz": "Сурет салуға арналған қылқаламдар"
-    },
-    "file": "/media/subjects/drawing.webp",
-    "verified": "2026-12-06",
-    "changes": "Resized to maximum 1200 px, converted to WebP, metadata removed. Display may crop with object-fit. No generative editing.",
-    "width": 900,
-    "height": 1200
   },
   {
     "id": "russian",
@@ -151,22 +96,117 @@
     "changes": "EXIF orientation applied; center-cropped to 4:5, resized to 1120 by 1400 pixels and encoded as WebP. No generated content or retouching. Adapted image remains CC BY-SA 4.0."
   },
   {
-    "id": "logic",
-    "title": "Closeup of Wooden Blocks",
-    "author": "Pavel Danilyuk",
-    "source": "https://www.pexels.com/photo/closeup-of-wooden-blocks-8111268/",
-    "download": "https://images.pexels.com/photos/8111268/pexels-photo-8111268.jpeg",
-    "license": "Pexels License",
-    "licenseUrl": "https://www.pexels.com/license/",
+    "id": "physics",
+    "title": "File:Foucault pendulum in Tellus Science Museum, 2013.jpg",
+    "author": "Stephen Rahn",
+    "source": "https://commons.wikimedia.org/wiki/File:Foucault_pendulum_in_Tellus_Science_Museum,_2013.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Foucault_pendulum_in_Tellus_Science_Museum%2C_2013.jpg/1280px-Foucault_pendulum_in_Tellus_Science_Museum%2C_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "alt": {
-      "ru": "Простые деревянные бруски, рассыпанные из открытого ящика на столе",
-      "kz": "Үстелдегі ашық жәшіктен шашылған қарапайым ағаш бөлшектер",
-      "en": "Plain wooden blocks scattered from an open wooden box on a table"
+      "ru": "Латунный маятник Фуко над циферблатом со сторонами света",
+      "kz": "Дүние тараптары көрсетілген циферблат үстіндегі жез Фуко маятнигі",
+      "en": "Brass Foucault pendulum suspended above a compass dial"
     },
-    "width": 935,
-    "height": 1400,
-    "file": "/media/subjects/logic-clear.webp",
+    "width": 900,
+    "height": 1200,
+    "file": "/media/subjects/physics.webp",
+    "verified": "2026-12-08",
+    "changes": "Resized proportionally to 900 by 1200 pixels, converted to WebP and stripped of metadata. Display may crop with object-fit. No generative editing."
+  },
+  {
+    "id": "chemistry",
+    "title": "File:Vintage laboratory glassware, Chemical Faculty, Gdansk University of Technology Poland.jpg",
+    "author": "LukaszKatlewa",
+    "source": "https://commons.wikimedia.org/wiki/File:Vintage_laboratory_glassware,_Chemical_Faculty,_Gdansk_University_of_Technology_Poland.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Vintage_laboratory_glassware%2C_Chemical_Faculty%2C_Gdansk_University_of_Technology_Poland.jpg/1280px-Vintage_laboratory_glassware%2C_Chemical_Faculty%2C_Gdansk_University_of_Technology_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": {
+      "ru": "Стеклянные химические колбы и лабораторные приборы на полках",
+      "kz": "Сөрелердегі шыны химиялық колбалар мен зертханалық аспаптар",
+      "en": "Glass laboratory flasks and distillation apparatus on display shelves"
+    },
+    "width": 960,
+    "height": 1200,
+    "file": "/media/subjects/chemistry.webp",
+    "verified": "2026-12-08",
+    "changes": "Center-cropped to 4:5, resized to 960 by 1200 pixels, converted to WebP and stripped of metadata. No generative editing. Adapted image remains CC BY-SA 4.0."
+  },
+  {
+    "id": "biology",
+    "title": "File:Leaf venation of Dorstenia.jpg",
+    "author": "SebastianBlumeArt",
+    "source": "https://commons.wikimedia.org/wiki/File:Leaf_venation_of_Dorstenia.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Leaf_venation_of_Dorstenia.jpg/1280px-Leaf_venation_of_Dorstenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": {
+      "ru": "Макросъёмка сетки жилок зелёного листа растения",
+      "kz": "Өсімдік жапырағының жасыл жүйке торын макротүсірілім",
+      "en": "Macro photograph showing the intricate venation of a green botanical leaf"
+    },
+    "width": 1200,
+    "height": 800,
+    "file": "/media/subjects/biology.webp",
+    "verified": "2026-12-08",
+    "changes": "Resized proportionally to 1200 by 800 pixels, converted to WebP and stripped of metadata. No generative editing. Adapted image remains CC BY-SA 4.0."
+  },
+  {
+    "id": "geography",
+    "title": "File:1794 Samuel Dunn Wall Map of the World in Hemispheres - Geographicus - World2-dunn-1794.jpg",
+    "author": "Samuel Dunn; Thomas Kitchin / Geographicus Rare Antique Maps",
+    "source": "https://commons.wikimedia.org/wiki/File:1794_Samuel_Dunn_Wall_Map_of_the_World_in_Hemispheres_-_Geographicus_-_World2-dunn-1794.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/1794_Samuel_Dunn_Wall_Map_of_the_World_in_Hemispheres_-_Geographicus_-_World2-dunn-1794.jpg/1280px-1794_Samuel_Dunn_Wall_Map_of_the_World_in_Hemispheres_-_Geographicus_-_World2-dunn-1794.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": {
+      "ru": "Старинная географическая карта мира в двух полушариях",
+      "kz": "Екі жарты шардағы көне географиялық дүниежүзі картасы",
+      "en": "Historic double-hemisphere world map showing continents and oceans"
+    },
+    "width": 1000,
+    "height": 842,
+    "file": "/media/subjects/geography.webp",
+    "verified": "2026-12-08",
+    "changes": "Resized proportionally to 1000 by 842 pixels, converted to WebP and stripped of metadata. Display may crop with object-fit. No generative editing."
+  },
+  {
+    "id": "history",
+    "title": "File:Ahmet yasawi.jpg",
+    "author": "CentrAsia",
+    "alt": {
+      "ru": "Мавзолей Ходжи Ахмеда Ясави в Туркестане",
+      "en": "The Mausoleum of Khoja Ahmed Yasawi in Turkistan",
+      "kz": "Түркістандағы Қожа Ахмет Ясауи кесенесі"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Ahmet_yasawi.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Ahmet_yasawi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "file": "/media/subjects/history.webp",
     "verified": "2026-12-06",
-    "changes": "EXIF orientation applied, resized proportionally to a maximum dimension of 1400 px and encoded as WebP. No generated content or retouching."
+    "changes": "Resized to maximum 1200 px, converted to WebP, metadata removed. Display may crop with object-fit. No generative editing.",
+    "width": 1142,
+    "height": 875
+  },
+  {
+    "id": "world-history",
+    "title": "File:Parthenon east Acropolis, Athens, Greece.jpg",
+    "author": "Jebulon",
+    "source": "https://commons.wikimedia.org/wiki/File:Parthenon_east_Acropolis,_Athens,_Greece.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Parthenon_east_Acropolis%2C_Athens%2C_Greece.jpg/1280px-Parthenon_east_Acropolis%2C_Athens%2C_Greece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": {
+      "ru": "Восточный фасад и колонны Парфенона в Афинах",
+      "kz": "Афинадағы Парфенонның шығыс қасбеті мен бағаналары",
+      "en": "Eastern colonnade and frieze of the Parthenon on the Acropolis of Athens"
+    },
+    "width": 791,
+    "height": 1200,
+    "file": "/media/subjects/world-history.webp",
+    "verified": "2026-12-08",
+    "changes": "Resized proportionally to 791 by 1200 pixels, converted to WebP and stripped of metadata. Display may crop with object-fit. No generative editing."
   }
 ]

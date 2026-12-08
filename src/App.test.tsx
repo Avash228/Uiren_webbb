@@ -50,10 +50,38 @@ test.each<Language>(["ru", "kz", "en"])(
       })[0],
     ).toHaveAttribute("href", TUTOR_URL);
     const subjects = document.querySelector(".subjects-grid") as HTMLElement;
-    expect(within(subjects).getAllByRole("link")).toHaveLength(9);
+    expect(within(subjects).getAllByRole("link")).toHaveLength(11);
     expect(document.querySelectorAll("details")).toHaveLength(5);
+    expect(document.getElementById("team")).not.toBeInTheDocument();
+    expect(document.querySelectorAll('a[href="mailto:sharipova.d@nisa.edu.kz"]')).toHaveLength(2);
+    expect(screen.getAllByLabelText("U1REN")).toHaveLength(2);
+    expect(document.querySelector('img[src*="paper-logo"]')).not.toBeInTheDocument();
   },
 );
+
+test("hero orbital scene renders all updated decorative labels", () => {
+  render(<Homepage language="ru" />);
+  const expectedLabels = [
+    "баламның баласы - жаным",
+    "Печорин",
+    "class Cs_majors",
+    "128√e980",
+    "Art majors",
+    "1 + 1 = 2",
+    "team furia",
+    "H₂O",
+    "verbal",
+    "planetary boundaries",
+    "Алаш",
+    "Brilliant!",
+  ];
+  const scene = document.querySelector(".learning-orbits") as SVGElement;
+  for (const label of expectedLabels) {
+    expect(within(scene as unknown as HTMLElement).getByText(label)).toBeInTheDocument();
+  }
+  expect(within(scene as unknown as HTMLElement).queryByText("class Gao")).not.toBeInTheDocument();
+  expect(within(scene as unknown as HTMLElement).queryByText("жаным")).not.toBeInTheDocument();
+});
 
 test("subject filters keep working application destinations", () => {
   render(<Homepage language="ru" />);
@@ -64,8 +92,12 @@ test("subject filters keep working application destinations", () => {
     within(grid).getByRole("link", { name: "Выбрать предмет: Казахский язык" }),
   ).toHaveAttribute("href", STUDENT_URL);
   expect(within(grid).queryByText("Математика")).not.toBeInTheDocument();
+  fireEvent.click(screen.getByRole("button", { name: "Науки и IT" }));
+  expect(within(grid).getAllByRole("link")).toHaveLength(5);
+  fireEvent.click(screen.getByRole("button", { name: "Гуманитарные" }));
+  expect(within(grid).getAllByRole("link")).toHaveLength(3);
   fireEvent.click(screen.getByRole("button", { name: /Все предметы/ }));
-  expect(within(grid).getAllByRole("link")).toHaveLength(9);
+  expect(within(grid).getAllByRole("link")).toHaveLength(11);
 });
 
 test("tour supports next, back, focus containment and Escape completion", () => {

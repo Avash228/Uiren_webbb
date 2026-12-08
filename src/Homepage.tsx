@@ -4,7 +4,6 @@ import { reviews } from "./siteReviews";
 import { LearningOrbit } from "./LearningOrbit";
 import { LessonSection } from "./LessonSection";
 import { SubjectExplorer } from "./SubjectExplorer";
-import { LeadershipSection } from "./LeadershipSection";
 import "./SiteRefinements.css";
 import {
   GuidedTour,
@@ -14,10 +13,13 @@ import {
 
 const navIds = ["about", "subjects", "process", "faq", "footer"];
 export function Wordmark() {
-  return <span className="wordmark" aria-label="ÜIREN">
-    <img src="/Uiren_webbb/media/project/paper-logo.webp" alt="ÜIREN — оригинальный логотип на клетчатой бумаге" width="82" height="73" />
-    <span aria-hidden="true">ÜIREN</span>
-  </span>;
+  return (
+    <span className="wordmark" aria-label="U1REN">
+      <span className="wordmark-text" aria-hidden="true">
+        U<span className="wordmark-accent">1</span>REN
+      </span>
+    </span>
+  );
 }
 export function Homepage({ language }: { language: Language }) {
   const text = content[language];
@@ -324,7 +326,6 @@ export function Homepage({ language }: { language: Language }) {
               ))}
             </div>
           </section>
-          <LeadershipSection language={language} />
           <section
             className="volunteer-section"
             id="volunteer"
@@ -366,7 +367,7 @@ export function Homepage({ language }: { language: Language }) {
                   }
                 >
                   <div className="review-top">
-                    <span>{i === 2 ? (language === "ru" ? "История Казахстана" : language === "kz" ? "Қазақстан тарихы" : "History of Kazakhstan") : text.subjects[[1, 0, 2][i]]}</span>
+                    <span>{text.subjects[[1, 0, 9][i]]}</span>
                     <span aria-hidden="true">“</span>
                   </div>
                   <blockquote>{review}</blockquote>
@@ -386,7 +387,7 @@ export function Homepage({ language }: { language: Language }) {
               <div className="section-heading" data-reveal>
                 <p className="eyebrow">{text.faqLabel}</p>
                 <h2 id="faq-heading">{text.faqTitle}</h2>
-                <a className="text-link" href="mailto:bekae07@gmail.com">
+                <a className="text-link" href="mailto:sharipova.d@nisa.edu.kz">
                   {text.contactsTitle}
                   <span aria-hidden="true">↗</span>
                 </a>
@@ -428,9 +429,9 @@ export function Homepage({ language }: { language: Language }) {
                 <strong>+7 701 526 6695</strong>
                 <i aria-hidden="true">↗</i>
               </a>
-              <a href="mailto:bekae07@gmail.com">
+              <a href="mailto:sharipova.d@nisa.edu.kz">
                 <span>{text.email}</span>
-                <strong>bekae07@gmail.com</strong>
+                <strong>sharipova.d@nisa.edu.kz</strong>
                 <i aria-hidden="true">↗</i>
               </a>
               <a href="https://www.instagram.com/u1ren.kz/" {...external}>

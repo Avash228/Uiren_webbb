@@ -3,16 +3,16 @@ import { content, Language } from "./siteContent";
 import "./OrbitalScene.css";
 
 const tracks = [
-  { rx: 280, ry: 155, angle: -28, seconds: 94, labels: ["жаным", "Печорин"], phases: [.25, .75] },
-  { rx: 265, ry: 170, angle: 35, seconds: -113, labels: ["class Gao", "128√e980"], phases: [.25, .75] },
-  { rx: 250, ry: 140, angle: 82, seconds: 132, labels: ["Art majors"], phases: [0] },
-  { rx: 300, ry: 120, angle: -8, seconds: -147, labels: ["1 + 1 = 2"], phases: [0] },
-  { rx: 290, ry: 115, angle: -57, seconds: 168, labels: ["team furia"], phases: [.5] },
+  { rx: 282, ry: 152, angle: -28, seconds: 96, labels: ["баламның баласы - жаным", "H₂O", "Печорин"], phases: [.04, .40, .72] },
+  { rx: 266, ry: 176, angle: 36, seconds: -115, labels: ["class Cs_majors", "128√e980"], phases: [.22, .72] },
+  { rx: 252, ry: 142, angle: 82, seconds: 132, labels: ["Art majors", "verbal"], phases: [.06, .56] },
+  { rx: 306, ry: 188, angle: -10, seconds: -148, labels: ["planetary boundaries", "1 + 1 = 2", "Алаш"], phases: [.02, .38, .72] },
+  { rx: 294, ry: 120, angle: -56, seconds: 168, labels: ["team furia", "Brilliant!"], phases: [.18, .68] },
 ];
 const copy = {
-  ru: { pause: "Остановить орбиты", play: "Продолжить движение", label: "Учебное пространство ÜIREN: оригинальный Ü, объёмные карточки и слова на пяти орбитах" },
-  kz: { pause: "Орбиталарды тоқтату", play: "Қозғалысты жалғастыру", label: "ÜIREN оқу кеңістігі: түпнұсқа Ü, көлемді карточкалар және бес орбитадағы сөздер" },
-  en: { pause: "Pause the orbits", play: "Resume motion", label: "The ÜIREN learning space: the original Ü, dimensional subject panels and words on five orbits" },
+  ru: { pause: "Остановить орбиты", play: "Продолжить движение", label: "Учебное пространство U1REN: оригинальный Ü, объёмные карточки и слова на пяти орбитах" },
+  kz: { pause: "Орбиталарды тоқтату", play: "Қозғалысты жалғастыру", label: "U1REN оқу кеңістігі: түпнұсқа Ü, көлемді карточкалар және бес орбитадағы сөздер" },
+  en: { pause: "Pause the orbits", play: "Resume motion", label: "The U1REN learning space: the original Ü, dimensional subject panels and words on five orbits" },
 };
 type Capsule = { x: number; y: number; radius: number };
 const panels = [

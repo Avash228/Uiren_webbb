@@ -3,41 +3,77 @@ import { content, Language, STUDENT_URL } from "./siteContent";
 import { subjectImages } from "./subjectImages";
 import "./SubjectExplorer.css";
 
-const subjectTypes = ["languages", "school", "school", "languages", "development", "development", "languages", "school", "development"];
+const subjectTypes = [
+  "languages",
+  "sciences",
+  "languages",
+  "languages",
+  "sciences",
+  "sciences",
+  "sciences",
+  "sciences",
+  "humanities",
+  "humanities",
+  "humanities",
+];
 const copy = {
-  ru: { preview: "Рассмотреть направление", hint: "Выберите предмет, чтобы познакомиться с направлением", online: "Онлайн-занятия", format: "С поддержкой волонтёра-наставника", descriptions: [
-    "Чтение, грамматика и разговорная практика.",
-    "От понятного условия задачи — к самостоятельному решению.",
-    "События, люди и связи, которые помогают понимать прошлое.",
-    "Казахская речь, чтение и работа с текстами.",
-    "Позиции, комбинации и умение думать на ход вперёд.",
-    "Наблюдение, форма и пространство для творческих проб.",
-    "Внимательное чтение, грамотность и выразительная речь.",
-    "Цифровые инструменты и знакомство с технологиями.",
-    "Закономерности, головоломки и поиск обоснованного ответа.",
-  ] },
-  kz: { preview: "Бағытпен танысу", hint: "Бағытпен танысу үшін пәнді таңдаңыз", online: "Онлайн сабақтар", format: "Ерікті тәлімгердің қолдауымен", descriptions: [
-    "Оқу, грамматика және сөйлеу тәжірибесі.",
-    "Есептің шартын түсінуден өз бетінше шешуге дейін.",
-    "Өткенді түсінуге көмектесетін оқиғалар, тұлғалар және байланыстар.",
-    "Қазақша сөйлеу, оқу және мәтіндермен жұмыс.",
-    "Позициялар, комбинациялар және бір жүріс алға ойлау.",
-    "Бақылау, пішін және шығармашылық ізденіске арналған кеңістік.",
-    "Мұқият оқу, сауаттылық және мәнерлі сөйлеу.",
-    "Цифрлық құралдар және технологиялармен танысу.",
-    "Заңдылықтар, басқатырғыштар және негізделген жауап іздеу.",
-  ] },
-  en: { preview: "Explore this subject", hint: "Choose a subject to take a closer look", online: "Online lessons", format: "With a volunteer mentor by your side", descriptions: [
-    "Reading, grammar and conversation practice.",
-    "From understanding a problem to finding your own solution.",
-    "Events, people and connections that help us understand the past.",
-    "Speaking Kazakh, reading and working with texts.",
-    "Positions, combinations and thinking one move ahead.",
-    "Observation, form and space to try creative ideas.",
-    "Close reading, clear writing and expressive speech.",
-    "Digital tools and an introduction to technology.",
-    "Patterns, puzzles and the search for a reasoned answer.",
-  ] },
+  ru: {
+    preview: "Рассмотреть направление",
+    hint: "Выберите предмет, чтобы познакомиться с направлением",
+    online: "Онлайн-занятия",
+    format: "С поддержкой волонтёра-наставника",
+    descriptions: [
+      "Чтение, грамматика и разговорная практика.",
+      "От понятного условия задачи — к самостоятельному решению.",
+      "Казахская речь, чтение и работа с текстами.",
+      "Внимательное чтение, грамотность и выразительная речь.",
+      "Алгоритмы, программирование и цифровая грамотность.",
+      "Законы движения, оптика, электричество и понимание явлений природы.",
+      "Строение вещества, реакции и разбор задач без зубрёжки.",
+      "Живые системы, клетка, генетика и природа человека.",
+      "Природные зоны, карты, климат и устройство нашей планеты.",
+      "Ключевые события, личности и наследие истории Казахстана.",
+      "Цивилизации, эпохи и связи, сформировавшие современный мир.",
+    ],
+  },
+  kz: {
+    preview: "Бағытпен танысу",
+    hint: "Бағытпен танысу үшін пәнді таңдаңыз",
+    online: "Онлайн сабақтар",
+    format: "Ерікті тәлімгердің қолдауымен",
+    descriptions: [
+      "Оқу, грамматика және сөйлеу тәжірибесі.",
+      "Есептің шартын түсінуден өз бетінше шешуге дейін.",
+      "Қазақша сөйлеу, оқу және мәтіндермен жұмыс.",
+      "Мұқият оқу, сауаттылық және мәнерлі сөйлеу.",
+      "Алгоритмдер, бағдарламалау және цифрлық сауаттылық.",
+      "Қозғалыс заңдары, оптика, электр және табиғат құбылыстарын түсіну.",
+      "Заттардың құрылысы, реакциялар және есептерді түсініп шығару.",
+      "Тірі жүйелер, жасуша, генетика және адам ағзасы.",
+      "Табиғи аймақтар, карталар, климат және Жер шарының құрылымы.",
+      "Қазақстан тарихындағы негізгі оқиғалар, тұлғалар және мұра.",
+      "Қазіргі әлемді қалыптастырған өркениеттер, дәуірлер және байланыстар.",
+    ],
+  },
+  en: {
+    preview: "Explore this subject",
+    hint: "Choose a subject to take a closer look",
+    online: "Online lessons",
+    format: "With a volunteer mentor by your side",
+    descriptions: [
+      "Reading, grammar and conversation practice.",
+      "From understanding a problem to finding your own solution.",
+      "Speaking Kazakh, reading and working with texts.",
+      "Close reading, clear writing and expressive speech.",
+      "Algorithms, coding foundations and digital fluency.",
+      "Motion, optics, electricity and understanding how nature works.",
+      "Matter, reactions and problem-solving without rote memorisation.",
+      "Living systems, cells, genetics and human biology.",
+      "Landscapes, maps, climate and how our planet is shaped.",
+      "Key events, figures and heritage across Kazakhstan's history.",
+      "Civilisations, eras and connections that shaped the modern world.",
+    ],
+  },
 };
 
 export function SubjectExplorer({ language }: { language: Language }) {
@@ -54,8 +90,8 @@ export function SubjectExplorer({ language }: { language: Language }) {
         <p>{text.subjectsText}</p>
       </div>
       <div className="filter-row" role="group" aria-label={text.all}>
-        {[["all", text.all], ["languages", text.languageFilter], ["development", text.developmentFilter]].map(([value, label]) =>
-          <button key={value} aria-pressed={filter === value} onClick={() => setFilter(value)}>{label}{value === "all" && <span>09</span>}</button>,
+        {[["all", text.all], ["languages", text.languageFilter], ["sciences", text.sciencesFilter], ["humanities", text.humanitiesFilter]].map(([value, label]) =>
+          <button key={value} aria-pressed={filter === value} onClick={() => setFilter(value)}>{label}{value === "all" && <span>{String(text.subjects.length).padStart(2, "0")}</span>}</button>,
         )}
       </div>
       <div className="subject-explorer">
